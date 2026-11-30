@@ -1,0 +1,36 @@
+package my.webstore.product;
+
+import lombok.RequiredArgsConstructor;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
+
+@RestController
+@CrossOrigin
+@RequestMapping("/api/products")
+@RequiredArgsConstructor // so we're using constructor injection
+public class ProductController {
+
+    private final ProductService service;
+
+    @GetMapping("/")
+    public ResponseEntity<List<Product>> getProducts() {
+        return new ResponseEntity<>(service.getProducts(), HttpStatus.OK);
+    }
+
+    @GetMapping("/{prodId}")
+    public Product getProductById(@PathVariable int prodId) {
+        return service.getProductById(prodId);
+    }
+
+
+    @GetMapping("/search")
+    public ResponseEntity<List<Product>> searchProducts(@RequestParam String keyword) {
+        IO.println("Searching with: %s".formatted(keyword));
+        List<Product> products = service.searchProducts(keyword);
+        return new ResponseEntity<>(products, HttpStatus.OK);
+    }
+
+}
