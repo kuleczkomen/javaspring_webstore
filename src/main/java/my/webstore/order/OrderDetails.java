@@ -1,4 +1,4 @@
-package my.webstore.model;
+package my.webstore.order;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -13,6 +13,10 @@ import java.math.BigDecimal;
 @Entity
 @Data @AllArgsConstructor @NoArgsConstructor
 public class OrderDetails {
+
+    /*
+    shouldn't it just be an Order order field?
+     */
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

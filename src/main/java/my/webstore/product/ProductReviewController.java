@@ -1,11 +1,9 @@
-package my.webstore.controller;
+package my.webstore.product;
 
 import lombok.AllArgsConstructor;
 import my.webstore.http.request.review.UpdateDescriptionRequest;
 import my.webstore.http.request.review.UpdateRatingRequest;
-import my.webstore.model.ProductReview;
 import my.webstore.http.request.review.ProductReviewRequest;
-import my.webstore.service.ProductReviewService;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.web.bind.annotation.*;

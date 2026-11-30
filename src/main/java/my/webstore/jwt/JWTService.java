@@ -1,4 +1,4 @@
-package my.webstore.service;
+package my.webstore.jwt;
 
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;

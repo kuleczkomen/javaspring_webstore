@@ -1,7 +1,7 @@
 package my.webstore.http.request.order;
 
 import com.fasterxml.jackson.annotation.JsonFormat;
-import my.webstore.model.OrderStatus;
+import my.webstore.order.OrderStatus;
 
 import java.math.BigDecimal;
 import java.util.Date;

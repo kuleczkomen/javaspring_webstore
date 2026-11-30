@@ -1,7 +1,6 @@
-package my.webstore.model;
+package my.webstore.product;
 
 import jakarta.persistence.*;
-import jakarta.persistence.criteria.CriteriaBuilder;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;

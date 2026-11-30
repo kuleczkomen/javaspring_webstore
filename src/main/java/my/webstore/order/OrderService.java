@@ -1,10 +1,9 @@
-package my.webstore.service;
+package my.webstore.order;
 
 import lombok.RequiredArgsConstructor;
-import my.webstore.model.Order;
-import my.webstore.model.User;
-import my.webstore.repo.OrdersRepo;
+import my.webstore.user.User;
 import my.webstore.http.request.order.OrderRequest;
+import my.webstore.user.UserService;
 import org.springframework.cache.annotation.CacheEvict;
 import org.springframework.cache.annotation.Cacheable;
 import org.springframework.stereotype.Service;
@@ -13,9 +12,9 @@ import java.util.List;
 
 @Service
 @RequiredArgsConstructor
-public class OrdersService {
+public class OrderService {
 
-    private final OrdersRepo repo;
+    private final OrderRepo repo;
     private final UserService userService;
 
     @Cacheable(value = "ordersByUserId", key="#email")

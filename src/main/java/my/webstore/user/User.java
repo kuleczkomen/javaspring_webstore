@@ -1,4 +1,4 @@
-package my.webstore.model;
+package my.webstore.user;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;

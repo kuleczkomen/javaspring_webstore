@@ -1,6 +1,5 @@
-package my.webstore.repo;
+package my.webstore.product;
 
-import my.webstore.model.ProductReview;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;

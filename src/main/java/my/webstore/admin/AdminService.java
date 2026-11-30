@@ -1,12 +1,13 @@
-package my.webstore.service;
+package my.webstore.admin;
 
 import my.webstore.config.SecurityConfig;
-import my.webstore.model.Role;
-import my.webstore.model.User;
-import my.webstore.repo.UserRepo;
+import my.webstore.user.Role;
+import my.webstore.user.User;
+import my.webstore.user.UserRepo;
 import my.webstore.http.request.admin.AdminLoginRequest;
 import my.webstore.http.request.admin.AdminRegisterRequest;
 import my.webstore.http.response.UserResponseForAdmin;
+import my.webstore.jwt.JWTService;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

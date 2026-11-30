@@ -4,24 +4,20 @@ This is a backend written in Java for a webstore. The app handles users, product
 
 ## 🚀 Tech Stack
 
-| Category | Technology |
-| --- | --- |
-| **Core Framework** | Spring Boot
-
+| Category             | Technology                  |
+|----------------------|-----------------------------|
+| **Core Framework**   | Spring Boot                 |
 |
-| **Security** | Spring Security
-
+| **Security**         | Spring Security             |
 |
-| **ORM** | Hibernate
-
+| **ORM**              | Hibernate                   |
 |
-| **Primary Database** | PostgreSQL
-
+| **Primary Database** | PostgreSQL                  |
 |
-| **Caching Layer** | Redis |
-| **Containerization** | Docker |
-| **Orchestration** | Kubernetes (GKE) |
-| **Cloud Provider** | Google Cloud Platform (GCP) |
+| **Caching Layer**    | Redis                       |
+| **Containerization** | Docker                      |
+| **Orchestration**    | Kubernetes (GKE)            |
+| **Cloud Provider**   | Google Cloud Platform (GCP) |
 
 ## ✨ Core Features
 

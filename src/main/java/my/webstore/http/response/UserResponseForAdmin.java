@@ -1,6 +1,6 @@
 package my.webstore.http.response;
 
-import my.webstore.model.Role;
+import my.webstore.user.Role;
 
 // role included
 public record UserResponseForAdmin(

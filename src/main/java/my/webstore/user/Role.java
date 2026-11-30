@@ -1,4 +1,4 @@
-package my.webstore.model;
+package my.webstore.user;
 
 public enum Role {
     ROLE_USER,

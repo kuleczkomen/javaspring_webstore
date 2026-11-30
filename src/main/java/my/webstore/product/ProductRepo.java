@@ -1,6 +1,5 @@
-package my.webstore.repo;
+package my.webstore.product;
 
-import my.webstore.model.Product;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.stereotype.Repository;

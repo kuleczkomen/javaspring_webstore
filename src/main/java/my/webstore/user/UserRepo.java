@@ -1,6 +1,5 @@
-package my.webstore.repo;
+package my.webstore.user;
 
-import my.webstore.model.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

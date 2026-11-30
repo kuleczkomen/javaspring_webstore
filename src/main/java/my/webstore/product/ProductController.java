@@ -1,8 +1,6 @@
-package my.webstore.controller;
+package my.webstore.product;
 
 import lombok.RequiredArgsConstructor;
-import my.webstore.model.Product;
-import my.webstore.service.ProductService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;

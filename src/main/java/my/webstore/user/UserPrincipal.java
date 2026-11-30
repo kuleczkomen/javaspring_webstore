@@ -1,4 +1,4 @@
-package my.webstore.model;
+package my.webstore.user;
 
 import lombok.AllArgsConstructor;
 import org.jspecify.annotations.Nullable;

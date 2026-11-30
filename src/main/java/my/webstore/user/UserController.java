@@ -1,11 +1,10 @@
-package my.webstore.controller;
+package my.webstore.user;
 
 import lombok.RequiredArgsConstructor;
 import my.webstore.http.request.user.LoginRequest;
 import my.webstore.http.request.user.PasswordRequest;
 import my.webstore.http.request.user.RegisterRequest;
 import my.webstore.http.response.UserResponse;
-import my.webstore.service.UserService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.security.core.userdetails.UserDetails;

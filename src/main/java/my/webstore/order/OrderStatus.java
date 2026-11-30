@@ -1,4 +1,4 @@
-package my.webstore.model;
+package my.webstore.order;
 
 public enum OrderStatus {
     PENDING,

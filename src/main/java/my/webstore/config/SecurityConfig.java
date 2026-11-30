@@ -2,8 +2,8 @@ package my.webstore.config;
 
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;
-import my.webstore.filter.JwtFilter;
-import my.webstore.service.MyUserDetailsService;
+import my.webstore.jwt.JwtFilter;
+import my.webstore.user.MyUserDetailsService;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.security.authentication.AuthenticationManager;

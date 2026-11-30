@@ -1,9 +1,8 @@
-package my.webstore.service;
+package my.webstore.product;
 
 import lombok.RequiredArgsConstructor;
-import my.webstore.model.ProductReview;
-import my.webstore.repo.ProductReviewRepo;
 import my.webstore.http.request.review.ProductReviewRequest;
+import my.webstore.user.UserService;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.web.server.ResponseStatusException;

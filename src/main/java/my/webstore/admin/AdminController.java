@@ -1,15 +1,14 @@
-package my.webstore.controller;
+package my.webstore.admin;
 
 import lombok.AllArgsConstructor;
-import my.webstore.model.Order;
-import my.webstore.model.Product;
+import my.webstore.order.Order;
+import my.webstore.product.Product;
 import my.webstore.http.request.admin.AdminLoginRequest;
 import my.webstore.http.request.admin.AdminRegisterRequest;
 import my.webstore.http.response.UserResponseForAdmin;
-import my.webstore.service.AdminService;
-import my.webstore.service.OrdersService;
-import my.webstore.service.ProductService;
-import my.webstore.service.UserService;
+import my.webstore.order.OrderService;
+import my.webstore.product.ProductService;
+import my.webstore.user.UserService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -23,7 +22,7 @@ public class AdminController {
 
     private final AdminService service;
     private final UserService userService;
-    private final OrdersService ordersService;
+    private final OrderService ordersService;
     private final ProductService productService;
 
 

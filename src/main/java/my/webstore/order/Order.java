@@ -1,4 +1,4 @@
-package my.webstore.model;
+package my.webstore.order;
 
 import com.fasterxml.jackson.annotation.JsonFormat;
 import jakarta.persistence.*;

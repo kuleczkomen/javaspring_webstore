@@ -1,12 +1,8 @@
-package my.webstore.service;
+package my.webstore.user;
 
 import lombok.RequiredArgsConstructor;
 import my.webstore.config.SecurityConfig;
-import my.webstore.model.Role;
-import my.webstore.model.User;
-import my.webstore.repo.UserRepo;
-import org.springframework.cache.annotation.CacheEvict;
-import org.springframework.cache.annotation.Cacheable;
+import my.webstore.jwt.JWTService;
 import my.webstore.http.request.user.LoginRequest;
 import my.webstore.http.request.user.PasswordRequest;
 import my.webstore.http.request.user.RegisterRequest;

@@ -1,10 +1,8 @@
-package my.webstore.controller;
+package my.webstore.order;
 
 import lombok.RequiredArgsConstructor;
-import my.webstore.model.Order;
 import my.webstore.http.request.order.OrderRequest;
-import my.webstore.service.OrdersService;
-import my.webstore.service.UserService;
+import my.webstore.user.UserService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
@@ -19,7 +17,7 @@ import java.util.List;
 @RequiredArgsConstructor // constructor injection
 public class OrderController {
 
-    private final OrdersService service;
+    private final OrderService service;
     private final UserService userService;
 
     @GetMapping("/my-orders")

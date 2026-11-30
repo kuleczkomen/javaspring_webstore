@@ -1,8 +1,6 @@
-package my.webstore.service;
+package my.webstore.product;
 
 import lombok.RequiredArgsConstructor;
-import my.webstore.model.Product;
-import my.webstore.repo.ProductRepo;
 import org.springframework.cache.annotation.CacheEvict;
 import org.springframework.cache.annotation.Cacheable;
 import org.springframework.http.HttpStatus;
